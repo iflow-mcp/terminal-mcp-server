@@ -1,8 +1,7 @@
 {
-  "name": "terminal-mcp-server",
+  "name": "@iflow-mcp/terminal-mcp-server",
   "version": "0.1.0",
   "description": "操作X主机",
-  "private": true,
   "type": "module",
   "bin": {
     "terminal-mcp-server": "./build/index.js"
